@@ -1,31 +1,18 @@
-# Portfolio Intelligence Platform — PRD
+# Apex Playbook — Atlas Prototype PRD
 
-Product Requirements Document for an agentic data platform that synthesizes cross-portfolio intelligence for PE-backed software companies.
+Public portfolio artifact: a **product requirements document for the Atlas interactive prototype** — the briefing-first UX for portfolio PMs at a fictional PE firm (**Apex Capital**), illustrated with synthetic companies such as Verdana Labs.
 
 ---
 
 ## What This Is
 
-This is a **product artifact / writing sample** — not runnable code. It demonstrates product thinking for a complex agentic platform designed to solve a real operational problem in private equity portfolio management.
+- **PRD.md** — Spec for **v0**: company switcher, structured brief, evidence expansion, chat panel, and synthetic data only. It intentionally **does not** prescribe production connectors or MCP implementation.
+- This repo is **documentation only** (no runnable app). The working **interactive prototype** that implements this pattern is maintained separately as static/HTML or Next demos under local project folders.
 
-The PRD was written for a PE firm that acquires ~one software company per week. Each acquired company uses the same categories of tools (CRM, project management) but configures them in completely bespoke ways. The platform described here uses AI agents to autonomously learn each company's operational language and synthesize cross-system intelligence for portfolio leadership.
+## Companion Artifact: Enablement Dashboard Prototype
 
-## Key Concepts
+An **unrelated** portfolio demo — an internal **AI enablement hub** (employee + leadership surfaces) for a fictional operations company — lives in the GitHub repo **`brandongalang/enablement-lab`**. It is **not** Atlas and not PE portfolio intelligence; it shows product/UX craft for enterprise AI rollout storytelling.
 
-- **Context Graph** — A structured, queryable representation of how a specific company uses its tools. Generated autonomously by a deep research agent that maps schema metadata, forms hypotheses about conventions, and validates them against live data.
+## Naming
 
-- **MCP Architecture** — The platform exposes the Context Graph and data connectors via [Model Context Protocol](https://modelcontextprotocol.io/) servers, making portfolio intelligence available inside existing AI tools (Claude, Cursor) rather than requiring a custom UI.
-
-- **Agentic Workflows** — Multi-pass deep research agents that scan, hypothesize, and validate. Lightweight maintenance agents that detect process drift over time. Briefing agents that synthesize findings into structured intelligence.
-
-- **Multi-Company Data Synthesis** — A repeatable playbook that onboards any acquired company's tooling without schema normalization or database migrations. The same structural questions are answered regardless of whether the company uses Jira or Linear, HubSpot or Zendesk.
-
-## The Problem It Solves
-
-When a PE firm acquires companies at pace, portfolio PMs inherit product roadmaps built on founder intuition. The data to make better decisions exists in CRMs and project management tools — but every company encodes decisions differently. Bespoke Jira label taxonomies, idiosyncratic HubSpot field usage, and custom deal stages that mean different things in different companies make manual synthesis unsustainable as a PM's portfolio grows from one company to twenty.
-
-This platform replaces weeks of manual discovery with an autonomous agent that learns how each company operates and delivers synthesized intelligence within an hour of integration.
-
-## Note
-
-This is a product artifact demonstrating PRD writing, systems thinking, and agentic architecture design. It is not associated with runnable source code.
+All company and people names are fictional. This document is **not** an employer deliverable and **not** associated with proprietary codebases.
